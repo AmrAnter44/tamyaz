@@ -1,6 +1,6 @@
 // أنظمة تميز الـ٨ — محتوى صفحة كل سيستم (/[locale]/systems/[slug]) ونسخة الماركداون و llms-full.txt.
 // المميزات مأخوذة من كروت SystemsDetails (messages/*.json → systemsDetails.items) ومن الأعمال المنشورة في
-// src/data/projects.js — ماتضيفش ميزة مش موجودة فعلًا في السيستم. الأرقام الوحيدة المسموحة: فروع الباربر (8) والصيدليات (6).
+// src/data/projects.js — ماتضيفش ميزة مش موجودة فعلًا في السيستم. الأرقام الوحيدة المسموحة: فروع الباربر (8) (6).
 // key = مفتاح الكارت في systemsDetails.items (ومنه بييجي رابط الديمو)
 
 const WA = "https://wa.me/201028518754";
@@ -452,7 +452,7 @@ export const systems = [
     icon: "Stethoscope",
     demo: "https://demo.clinc.tamyaz.online/login",
     branches: 16,
-    related: ["dental-clinic-system", "pharmacy-system", "barber-booking-system"],
+    related: ["dental-clinic-system", "barber-booking-system"],
     article: "best-clinic-management-software-egypt",
     ar: {
       name: "تميز كلينك",
@@ -530,7 +530,7 @@ systems.push(
     icon: "Smile",
     demo: "https://demo.dental.tamyaz.online/login",
     branches: 9,
-    related: ["clinic-management-system", "pharmacy-system", "barber-booking-system"],
+    related: ["clinic-management-system", "barber-booking-system"],
     article: "best-dental-clinic-software-egypt",
     ar: {
       name: "تميز دنتال",
@@ -588,76 +588,6 @@ systems.push(
         },
         { q: "Does the software support treatment plans?", a: "Yes. The patient file includes the treatment plan." },
         { q: "Can patients pay in installments?", a: "Yes. Tamyaz Dental includes invoices and installments." },
-      ],
-    },
-  }),
-
-  system({
-    slug: "pharmacy-system",
-    key: "pharma",
-    icon: "Pill",
-    demo: "https://demo.pharma.tamyaz.online/login",
-    branches: 6,
-    related: ["clinic-management-system", "retail-pos-system", "dental-clinic-system"],
-    article: "best-pharmacy-management-system-egypt",
-    ar: {
-      name: "تميز فارما",
-      category: "برنامج إدارة صيدليات",
-      h1: "برنامج إدارة صيدلية وكاشير صيدليات في مصر",
-      title: "برنامج إدارة صيدلية في مصر — كاشير ومخزون وصلاحيات | تميز فارما",
-      description:
-        "تميز فارما: برنامج إدارة صيدليات في مصر — نقطة بيع للصيدلية، المخزون وتواريخ الصلاحية، المشتريات والموردين، الشيفتات وفروقات الخزنة، ولينا وعلينا. شغال في أكتر من 6 فروع.",
-      answer:
-        "تميز فارما برنامج إدارة صيدليات في مصر بيخلّي البيع والمخزون والصلاحيات تحت عينك: نقطة بيع للصيدلية، المخزون وتواريخ الصلاحية، المشتريات والموردين، الشيفتات وفروقات الخزنة، ولينا وعلينا. البرنامج شغال حاليًا في أكتر من 6 فروع صيدليات، بالعربي وعلى الموبايل والكمبيوتر، والديمو متاح من غير تسجيل.",
-      audience: [
-        "الصيدليات الفردية",
-        "سلاسل الصيدليات اللي عندها أكتر من فرع",
-        "أصحاب الصيدليات اللي عايزين يتابعوا الصلاحيات وفروقات الخزنة",
-      ],
-      features: [
-        { title: "نقطة بيع للصيدلية", text: "كاشير معمول لشغل الصيدلية." },
-        { title: "المخزون وتواريخ الصلاحية", text: "تعرف الرصيد وتواريخ الصلاحية قبل ما الصنف يبوظ." },
-        { title: "المشتريات والموردين", text: "فواتير الشراء وحسابات الموردين في مكان واحد." },
-        { title: "الشيفتات وفروقات الخزنة", text: "كل شيفت بيتقفل وتبان فروقات الخزنة." },
-        { title: "لينا وعلينا", text: "المديونيات اللي ليك واللي عليك متسجلة." },
-      ],
-      faq: [
-        {
-          q: "إيه أفضل برنامج إدارة صيدلية في مصر؟",
-          a: "أفضل برنامج صيدلية هو اللي بيجمع الكاشير والمخزون بتواريخ الصلاحية والمشتريات والموردين والشيفتات وفروقات الخزنة ولينا وعلينا، بالعربي. تميز فارما بيعمل ده وشغال حاليًا في أكتر من 6 فروع، والديمو متاح مجانًا.",
-        },
-        { q: "هل البرنامج بيتابع تواريخ الصلاحية؟", a: "أيوه. فيه المخزون وتواريخ الصلاحية." },
-        { q: "كام صيدلية شغالة على تميز فارما؟", a: "تميز فارما شغال حاليًا في أكتر من 6 فروع." },
-      ],
-    },
-    en: {
-      name: "Tamyaz Pharma",
-      category: "Pharmacy management system",
-      h1: "Pharmacy Management & POS System in Egypt",
-      title: "Pharmacy Management System in Egypt — POS, Stock & Expiry Dates | Tamyaz Pharma",
-      description:
-        "Tamyaz Pharma: a pharmacy management system in Egypt — pharmacy POS, stock and expiry dates, purchases and suppliers, shifts and cash-drawer differences, receivables and payables. Running in 6+ branches.",
-      answer:
-        "Tamyaz Pharma is a pharmacy management system in Egypt that keeps sales, stock and expiry dates under control: a pharmacy point of sale, stock and expiry dates, purchases and suppliers, shifts and cash-drawer differences, and receivables and payables. It currently runs in 6+ pharmacy branches, in Arabic on mobile and desktop, and the demo is open with no sign-up.",
-      audience: [
-        "Independent pharmacies",
-        "Pharmacy chains with more than one branch",
-        "Owners who want to follow expiry dates and cash-drawer differences",
-      ],
-      features: [
-        { title: "Pharmacy point of sale", text: "A cashier built for pharmacy work." },
-        { title: "Stock and expiry dates", text: "Know your stock and expiry dates before items go to waste." },
-        { title: "Purchases and suppliers", text: "Purchase invoices and supplier accounts in one place." },
-        { title: "Shifts and cash-drawer differences", text: "Every shift closes and drawer differences show up." },
-        { title: "Receivables and payables", text: "What others owe you and what you owe, on record." },
-      ],
-      faq: [
-        {
-          q: "What is the best pharmacy management system in Egypt?",
-          a: "The best pharmacy system brings the cashier, stock with expiry dates, purchases and suppliers, shifts, drawer differences and receivables/payables together in Arabic. Tamyaz Pharma does that and currently runs in 6+ branches; the demo is free.",
-        },
-        { q: "Does the system track expiry dates?", a: "Yes. It includes stock and expiry dates." },
-        { q: "How many pharmacies run on Tamyaz Pharma?", a: "Tamyaz Pharma currently runs in 6+ branches." },
       ],
     },
   }),
@@ -738,7 +668,7 @@ systems.push(
     icon: "ShoppingBag",
     demo: "https://demo.shop.tamyaz.online/login",
     branches: 5,
-    related: ["cafe-pos-system", "pharmacy-system", "gym-bar-system"],
+    related: ["cafe-pos-system", "gym-bar-system"],
     article: "best-retail-pos-online-store-egypt",
     portfolio: "/portfolio/memo-cosmetics-system",
     ar: {

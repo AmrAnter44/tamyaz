@@ -14,7 +14,7 @@ const COPY = {
   ar: {
     title: "مدونة تميز — أدلة اختيار أنظمة الإدارة والكاشير في مصر",
     description:
-      "أدلة عملية لاختيار سيستم كاشير الكافيه، سيستم المطاعم، سيستم حجز الباربر، برنامج العيادات وعيادات الأسنان، برنامج الصيدليات، بار الجيم، وكاشير المحلات في مصر.",
+      "أدلة عملية لاختيار سيستم كاشير الكافيه، سيستم المطاعم، سيستم حجز الباربر، برنامج العيادات وعيادات الأسنان، بار الجيم، وكاشير المحلات في مصر.",
     h1: "المدونة",
     intro: "أدلة اختيار عملية لأصحاب البيزنس في مصر: إزاي تختار السيستم المناسب لشغلك، وتسأل إيه قبل ما تشتري.",
     home: "الرئيسية",
@@ -23,7 +23,7 @@ const COPY = {
   en: {
     title: "Tamyaz Blog — Guides to Choosing Management and POS Systems in Egypt",
     description:
-      "Practical guides to choosing a café POS, restaurant system, barbershop booking system, clinic and dental software, pharmacy system, gym-bar POS and retail POS in Egypt.",
+      "Practical guides to choosing a café POS, restaurant system, barbershop booking system, clinic and dental software, gym-bar POS and retail POS in Egypt.",
     h1: "Blog",
     intro: "Practical buyer's guides for business owners in Egypt: how to choose the right system for your business and what to ask before you buy.",
     home: "Home",

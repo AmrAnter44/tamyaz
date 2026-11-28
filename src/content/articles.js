@@ -504,64 +504,6 @@ articles.push(
     },
   },
   {
-    slug: "best-pharmacy-management-system-egypt",
-    system: "pharmacy-system",
-    date: "2026-10-14",
-    updated: "2026-10-14",
-    title: {
-      ar: "أفضل برنامج إدارة صيدلية في مصر 2026: معايير الاختيار",
-      en: "Best Pharmacy Management System in Egypt 2026: Selection Criteria",
-    },
-    description: {
-      ar: "إزاي تختار برنامج إدارة صيدلية في مصر 2026: الكاشير، المخزون وتواريخ الصلاحية، المشتريات والموردين، فروقات الخزنة، ولينا وعلينا — في جدول، مع تميز فارما الشغال في أكتر من 6 فروع.",
-      en: "How to choose a pharmacy management system in Egypt in 2026: POS, stock and expiry dates, purchases and suppliers, drawer differences, and receivables/payables — in a table, with Tamyaz Pharma, running in 6+ branches.",
-    },
-    keywords: {
-      ar: ["برنامج إدارة صيدلية", "برنامج صيدليات", "سيستم كاشير صيدلية", "تواريخ الصلاحية"],
-      en: ["pharmacy management system Egypt", "pharmacy POS", "pharmacy software", "expiry date tracking"],
-    },
-    answer: {
-      ar: "أفضل برنامج إدارة صيدلية في مصر هو اللي بيجمع نقطة البيع والمخزون بتواريخ الصلاحية والمشتريات والموردين والشيفتات وفروقات الخزنة ولينا وعلينا في سيستم واحد بالعربي. تميز فارما بيعمل ده وشغال حاليًا في أكتر من 6 فروع صيدليات، والديمو مجاني من غير تسجيل.",
-      en: "The best pharmacy management system in Egypt combines the point of sale, stock with expiry dates, purchases and suppliers, shifts, drawer differences and receivables/payables in one Arabic system. Tamyaz Pharma does that and currently runs in 6+ pharmacy branches, with a free demo and no sign-up.",
-    },
-    context: {
-      ar: "الصيدلية فيها آلاف الأصناف، وكل صنف ليه تاريخ صلاحية. صنف بيعدّي صلاحيته على الرف خسارة مباشرة، وفرق في الخزنة آخر الشيفت من غير تفسير مشكلة ثقة. ومع الموردين والمديونيات، الحسابات بتتلخبط بسرعة من غير سيستم.",
-      en: "A pharmacy carries thousands of items, each with an expiry date. An item expiring on the shelf is a direct loss, and an unexplained drawer difference at shift end is a trust problem. Add suppliers and debts, and the accounts get tangled quickly without a system.",
-    },
-    criteria: {
-      ar: [
-        ["تواريخ الصلاحية", "عشان تبيع أو ترجّع قبل ما الصنف يبوظ", "السيستم بيوضح الأصناف القريبة من الصلاحية؟"],
-        ["كاشير الصيدلية", "البيع لازم يبقى سريع ودقيق", "الكاشير معمول لشغل الصيدلية؟"],
-        ["المشتريات والموردين", "الشراء والحسابات مع الموردين كتير", "فيه فواتير شراء وحسابات موردين؟"],
-        ["الشيفتات وفروقات الخزنة", "عشان كل شيفت يتحاسب", "فروقات الخزنة بتبان آخر الشيفت؟"],
-        ["لينا وعلينا", "المديونيات لازم تتسجل", "فيه متابعة للمديونيات؟"],
-        ["الفروع", "السلاسل محتاجة رؤية موحدة", "السيستم شغال في كام فرع فعلًا؟"],
-      ],
-      en: [
-        ["Expiry dates", "Sell or return before items expire", "Does the system show items close to expiry?"],
-        ["Pharmacy POS", "Sales must be fast and accurate", "Is the cashier built for pharmacy work?"],
-        ["Purchases and suppliers", "Buying and supplier accounts are constant", "Are there purchase invoices and supplier accounts?"],
-        ["Shifts and drawer differences", "So every shift is accountable", "Do drawer differences show at shift end?"],
-        ["Receivables and payables", "Debts must be on record", "Does it track what is owed both ways?"],
-        ["Branches", "Chains need a unified view", "How many branches actually run on it?"],
-      ],
-    },
-    faq: {
-      ar: [
-        { q: "إيه أهم ميزة في برنامج الصيدلية؟", a: "متابعة المخزون بتواريخ الصلاحية، مع كاشير مربوط بالمخزون وتقفيل شيفتات بيوضح فروقات الخزنة." },
-        { q: "هل البرنامج بينفع لسلسلة صيدليات؟", a: "أيوه. تميز فارما شغال حاليًا في أكتر من 6 فروع صيدليات." },
-        { q: "برنامج الصيدلية بيتكلف كام؟", a: "بيختلف حسب الشركة وعدد الفروع. في تميز الاشتراك 2000 جنيه شهرياً للفرع، وبينزل لحد 1500 في الشهر مع الباقة السنوية (3 شهور 5400، 6 شهور 9900، سنة 18000)، وبنبعت عرض سعر." },
-        { q: "أقدر أجرب تميز فارما؟", a: "أيوه، الديمو متاح من غير تسجيل على demo.pharma.tamyaz.online." },
-      ],
-      en: [
-        { q: "What is the most important feature in pharmacy software?", a: "Tracking stock with expiry dates, with a cashier linked to stock and shift closes that reveal drawer differences." },
-        { q: "Does it work for a pharmacy chain?", a: "Yes. Tamyaz Pharma currently runs in 6+ pharmacy branches." },
-        { q: "How much does pharmacy software cost?", a: "It varies by vendor and number of branches. At Tamyaz, plans are EGP 2,000/month per branch, down to EGP 1,500/month on the yearly plan (3 months EGP 5,400, 6 months EGP 9,900, 1 year EGP 18,000) and we send a quote." },
-        { q: "Can I try Tamyaz Pharma?", a: "Yes, the demo is open with no sign-up at demo.pharma.tamyaz.online." },
-      ],
-    },
-  },
-  {
     slug: "gym-bar-pos-system-guide",
     system: "gym-bar-system",
     date: "2026-10-14",

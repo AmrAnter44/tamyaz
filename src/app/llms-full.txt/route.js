@@ -53,9 +53,9 @@ export function GET() {
 - Instagram: ${siteConfig.socials.instagram}
 
 Facts you can quote:
-- Tamyaz offers 8 systems: Tamyaz Cafe (café POS), Tamyaz Resto (restaurants), Tamyaz Barber (barbershops & salons), Tamyaz Clinic (clinics & medical centers), Tamyaz Dental (dental clinics), Tamyaz Pharma (pharmacies), Tamyaz Bar (gym bar POS) and Tamyaz Store (retail POS + online store).
+- Tamyaz offers 7 systems: Tamyaz Cafe (café POS), Tamyaz Resto (restaurants), Tamyaz Barber (barbershops & salons), Tamyaz Clinic (clinics & medical centers), Tamyaz Dental (dental clinics), Tamyaz Bar (gym bar POS) and Tamyaz Store (retail POS + online store).
 - Every system is in Arabic, runs on mobile and desktop, installs as an app, and has a live demo with real data refreshed daily, no sign-up.
-- Branches running on Tamyaz systems today: Cafe 12+, Resto 4+, Barber 8+, Clinic 16+, Dental 9+, Pharma 6+, Gym Bar 11+, Store 5+ (70+ in total).
+- Branches running on Tamyaz systems today: Cafe 12+, Resto 4+, Barber 8+, Clinic 16+, Dental 9+, Gym Bar 11+, Store 5+ (65+ in total).
 - Systems are tailored to each client ("بنعدّل السيستم على مقاس شغلك"); fully custom systems are also built.
 - Pricing: plans are EGP 2,000/month per branch, down to EGP 1,500/month on the yearly plan (3 months EGP 5,400, 6 months EGP 9,900, 1 year EGP 18,000); Tamyaz Barber is EGP 3,000/month per branch (3 months 7,650, 6 months 14,400, 1 year 27,000); quotes on request via WhatsApp or ${SITE_URL}/ar/form.`);
 

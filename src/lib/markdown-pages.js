@@ -196,7 +196,7 @@ function aboutPage(locale) {
     locale === "ar"
       ? [
           "تميز (Tamyaz) شركة برمجيات مصرية بدأت في 2023. بنبني أنظمة إدارة وكاشير جاهزة لأنواع البيزنس اللي بتقابلها كل يوم في مصر، وبنعدّلها على مقاس شغل كل عميل.",
-          "كل سيستم بالعربي، بيفتح على الموبايل والكمبيوتر، وبيتنزل كتطبيق، وليه ديمو مفتوح من غير تسجيل. الفروع الشغالة على أنظمة تميز حاليًا: كافيه +12، مطاعم +4، باربر +8، كلينك +16، أسنان +9، فارما +6، بار الجيم +11، متجر +5 — أكتر من 70 فرع إجمالًا.",
+          "كل سيستم بالعربي، بيفتح على الموبايل والكمبيوتر، وبيتنزل كتطبيق، وليه ديمو مفتوح من غير تسجيل. الفروع الشغالة على أنظمة تميز حاليًا: كافيه +12، مطاعم +4، باربر +8، كلينك +16، أسنان +9، بار الجيم +11، متجر +5 — أكتر من 65 فرع إجمالًا.",
           `## ${L.ar.systems}`,
           systemsList("ar"),
           "## من أعمالنا",
@@ -204,7 +204,7 @@ function aboutPage(locale) {
         ]
       : [
           "Tamyaz (تميز) is an Egyptian software company that started in 2023. We build ready-made management and POS systems for the kinds of businesses you meet every day in Egypt, and tailor them to how each client works.",
-          "Every system is in Arabic, opens on mobile and desktop, installs as an app, and has an open demo with no sign-up. Branches running on Tamyaz systems today: Cafe 12+, Resto 4+, Barber 8+, Clinic 16+, Dental 9+, Pharma 6+, Gym Bar 11+, Store 5+ (70+ in total).",
+          "Every system is in Arabic, opens on mobile and desktop, installs as an app, and has an open demo with no sign-up. Branches running on Tamyaz systems today: Cafe 12+, Resto 4+, Barber 8+, Clinic 16+, Dental 9+, Gym Bar 11+, Store 5+ (65+ in total).",
           `## ${L.en.systems}`,
           systemsList("en"),
           "## From our work",

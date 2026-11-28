@@ -15,12 +15,12 @@ import { SITE_URL } from "@/lib/site";
 
 const COPY = {
   ar: {
-    title: "أنظمة تميز: 8 أنظمة إدارة وكاشير للبيزنس في مصر",
+    title: "أنظمة تميز: 7 أنظمة إدارة وكاشير للبيزنس في مصر",
     description:
-      "كل أنظمة تميز في صفحة واحدة: سيستم كاشير كافيه، سيستم مطاعم، سيستم حجز باربر، برنامج عيادات، برنامج عيادة أسنان، برنامج صيدلية، كاشير بار الجيم، وكاشير محل مع متجر أونلاين — بديمو مجاني.",
-    h1: "8 أنظمة إدارة وكاشير للبيزنس في مصر",
+      "كل أنظمة تميز في صفحة واحدة: سيستم كاشير كافيه، سيستم مطاعم، سيستم حجز باربر، برنامج عيادات، برنامج عيادة أسنان، كاشير بار الجيم، وكاشير محل مع متجر أونلاين — بديمو مجاني.",
+    h1: "7 أنظمة إدارة وكاشير للبيزنس في مصر",
     intro:
-      "تميز بتقدّم 8 أنظمة جاهزة، كل واحد معمول لنوع بيزنس معيّن: الكافيهات، المطاعم، الباربر شوب، العيادات، عيادات الأسنان، الصيدليات، بار الجيم، والمحلات. كل سيستم بالعربي، بيفتح على الموبايل والكمبيوتر، بيتنزل كتطبيق، وليه ديمو تقدر تجربه دلوقتي من غير تسجيل.",
+      "تميز بتقدّم 7 أنظمة جاهزة، كل واحد معمول لنوع بيزنس معيّن: الكافيهات، المطاعم، الباربر شوب، العيادات، عيادات الأسنان، بار الجيم، والمحلات. كل سيستم بالعربي، بيفتح على الموبايل والكمبيوتر، بيتنزل كتطبيق، وليه ديمو تقدر تجربه دلوقتي من غير تسجيل.",
     details: "تفاصيل السيستم",
     demo: "الديمو",
     branches: (n) => `شغال في ${n}+ فرع`,
@@ -30,12 +30,12 @@ const COPY = {
     ctaText: "بنعدّل أي سيستم على مقاس شغلك، أو بنعملك سيستم كاستم من الفكرة لحد التشغيل. الاشتراك 2000 جنيه شهرياً للفرع، وبينزل لحد 1500 في الشهر مع الباقة السنوية (3 شهور 5400، 6 شهور 9900، سنة 18000) — كلمنا ونبعتلك عرض سعر.",
   },
   en: {
-    title: "Tamyaz Systems: 8 Management & POS Systems for Businesses in Egypt",
+    title: "Tamyaz Systems: 7 Management & POS Systems for Businesses in Egypt",
     description:
-      "All Tamyaz systems on one page: café POS, restaurant system, barbershop booking, clinic software, dental clinic software, pharmacy system, gym-bar POS, and retail POS with an online store — with free demos.",
-    h1: "8 management & POS systems for businesses in Egypt",
+      "All Tamyaz systems on one page: café POS, restaurant system, barbershop booking, clinic software, dental clinic software, gym-bar POS, and retail POS with an online store — with free demos.",
+    h1: "7 management & POS systems for businesses in Egypt",
     intro:
-      "Tamyaz offers 8 ready-made systems, each built for one type of business: cafés, restaurants, barbershops, clinics, dental clinics, pharmacies, gym bars and retail shops. Every system is in Arabic, opens on mobile and desktop, installs as an app, and has a demo you can try right now with no sign-up.",
+      "Tamyaz offers 7 ready-made systems, each built for one type of business: cafés, restaurants, barbershops, clinics, dental clinics, gym bars and retail shops. Every system is in Arabic, opens on mobile and desktop, installs as an app, and has a demo you can try right now with no sign-up.",
     details: "System details",
     demo: "Demo",
     branches: (n) => `Running in ${n}+ branches`,
@@ -135,7 +135,7 @@ export default async function SystemsIndexPage({ params }) {
         </h2>
         <div className="flex flex-col gap-3">
           <h3 className="text-lg font-bold text-ink-2">
-            {locale === "ar" ? "كافيه · مطاعم · عيادات · أسنان · صيدليات · بار الجيم · متاجر" : "Cafe · Restaurant · Clinic · Dental · Pharmacy · Gym bar · Store"}
+            {locale === "ar" ? "كافيه · مطاعم · عيادات · أسنان · بار الجيم · متاجر" : "Cafe · Restaurant · Clinic · Dental · Gym bar · Store"}
           </h3>
           <PricingCards system={null} systemName={locale === "ar" ? "أنظمة تميز" : "Tamyaz systems"} locale={locale} />
         </div>

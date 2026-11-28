@@ -7,7 +7,6 @@ import {
   Scissors,
   Stethoscope,
   Smile,
-  Pill,
   Dumbbell,
   ShoppingBag,
 } from "lucide-react";
@@ -21,7 +20,6 @@ const ICONS = {
   barber: Scissors,
   clinic: Stethoscope,
   dental: Smile,
-  pharmacy: Pill,
   gym: Dumbbell,
   store: ShoppingBag,
 };
@@ -33,12 +31,11 @@ const DETAIL_IDS = {
   barber: "barber",
   clinic: "clinic",
   dental: "dental",
-  pharmacy: "pharma",
   gym: "bar",
   store: "shop",
 };
 
-const ORDER = ["cafe", "restaurant", "barber", "clinic", "dental", "pharmacy", "gym", "store"];
+const ORDER = ["cafe", "restaurant", "barber", "clinic", "dental", "gym", "store"];
 
 // كل كام ثانية العنصر المميز بيتنقل للي بعده
 const STEP_MS = 1800;

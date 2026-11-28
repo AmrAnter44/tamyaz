@@ -11,7 +11,7 @@ const WHATSAPP_URL = 'https://wa.me/201028518754';
 const TURNSTILE_SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY || '';
 
 // نفس مفاتيح كروت SystemsDetails (#sys-<key>) + مخصوص + موقع/تطبيق
-export const SYSTEM_KEYS = ['cafe', 'resto', 'barber', 'clinic', 'dental', 'pharma', 'bar', 'shop'];
+export const SYSTEM_KEYS = ['cafe', 'resto', 'barber', 'clinic', 'dental', 'bar', 'shop'];
 export const TM_INTERESTS = [...SYSTEM_KEYS, 'custom', 'web_app'];
 
 const TEXT = {
@@ -25,7 +25,7 @@ const TEXT = {
     business: 'اسم النشاط',
     businessPh: 'مثال: كافيه الريحان',
     businessType: 'نوع النشاط',
-    businessTypePh: 'مثال: كافيه، صيدلية، عيادة…',
+    businessTypePh: 'مثال: كافيه، مطعم، عيادة…',
     city: 'المدينة',
     cityPh: 'مثال: الجيزة',
     interest: 'محتاج أنهي سيستم؟',
@@ -40,7 +40,7 @@ const TEXT = {
     again: 'ابعت طلب تاني',
     orWhatsapp: 'أو كلمنا واتساب',
     interests: { custom: 'سيستم مخصوص', web_app: 'موقع / تطبيق' },
-    businessTypes: ['كافيه', 'مطعم', 'باربر / صالون', 'عيادة', 'عيادة أسنان', 'صيدلية', 'جيم', 'محل / ستور'],
+    businessTypes: ['كافيه', 'مطعم', 'باربر / صالون', 'عيادة', 'عيادة أسنان', 'جيم', 'محل / ستور'],
     errors: {
       invalid_name: 'اكتب اسمك (من ٢ لـ ٨٠ حرف).',
       invalid_phone: 'رقم الموبايل لازم يكون رقم مصري صحيح (مثال: 01012345678).',
@@ -64,7 +64,7 @@ const TEXT = {
     business: 'Business name',
     businessPh: 'e.g. Rayhan Cafe',
     businessType: 'Business type',
-    businessTypePh: 'e.g. cafe, pharmacy, clinic…',
+    businessTypePh: 'e.g. cafe, restaurant, clinic…',
     city: 'City',
     cityPh: 'e.g. Giza',
     interest: 'Which system do you need?',
@@ -79,7 +79,7 @@ const TEXT = {
     again: 'Send another request',
     orWhatsapp: 'Or chat on WhatsApp',
     interests: { custom: 'Custom system', web_app: 'Website / app' },
-    businessTypes: ['Cafe', 'Restaurant', 'Barber / salon', 'Clinic', 'Dental clinic', 'Pharmacy', 'Gym', 'Shop / store'],
+    businessTypes: ['Cafe', 'Restaurant', 'Barber / salon', 'Clinic', 'Dental clinic', 'Gym', 'Shop / store'],
     errors: {
       invalid_name: 'Please enter your name (2–80 characters).',
       invalid_phone: 'Please enter a valid Egyptian mobile number (e.g. 01012345678).',

@@ -19,8 +19,8 @@ export const siteConfig = {
 
   // بيان الهوية — بيتكرر حرفيًا في الميتاداتا والـschema و llms.txt وصفحة "عن تميز"
   tagline: {
-    ar: "تميز (Tamyaz) شركة برمجيات مصرية بتقدّم 8 أنظمة إدارة وكاشير جاهزة للبيزنس: الكافيهات، المطاعم، الباربر شوب والصالونات، العيادات، عيادات الأسنان، الصيدليات، بار الجيم، والمحلات والمتاجر الأونلاين — بالعربي، على الموبايل والكمبيوتر، وبنعدّل السيستم على مقاس شغلك. وكمان بنعمل مواقع وتطبيقات وهوية بصرية وإنتاج فيديو.",
-    en: "Tamyaz (تميز) is an Egyptian software company offering 8 ready-made management and POS systems for businesses: cafés, restaurants, barbershops and salons, clinics, dental clinics, pharmacies, gym bars, and retail shops with online stores — in Arabic, on mobile and desktop, and customized to how you work. It also builds websites, mobile apps, brand identity and video content.",
+    ar: "تميز (Tamyaz) شركة برمجيات مصرية بتقدّم 7 أنظمة إدارة وكاشير جاهزة للبيزنس: الكافيهات، المطاعم، الباربر شوب والصالونات، العيادات، عيادات الأسنان، بار الجيم، والمحلات والمتاجر الأونلاين — بالعربي، على الموبايل والكمبيوتر، وبنعدّل السيستم على مقاس شغلك. وكمان بنعمل مواقع وتطبيقات وهوية بصرية وإنتاج فيديو.",
+    en: "Tamyaz (تميز) is an Egyptian software company offering 7 ready-made management and POS systems for businesses: cafés, restaurants, barbershops and salons, clinics, dental clinics, gym bars, and retail shops with online stores — in Arabic, on mobile and desktop, and customized to how you work. It also builds websites, mobile apps, brand identity and video content.",
   },
 
   email: "tamyazcompany@gmail.com",

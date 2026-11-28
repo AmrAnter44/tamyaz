@@ -7,17 +7,17 @@ const faqs = {
     {
       id: "what-is-tamyaz",
       q: "يعني إيه تميز (Tamyaz)؟",
-      a: "تميز شركة برمجيات مصرية بدأت في 2023، بتقدّم 8 أنظمة إدارة وكاشير جاهزة للبيزنس: تميز كافيه، تميز ريستورانت، تميز باربر، تميز كلينك، تميز دنتال، تميز فارما، تميز بار (بار الجيم)، وتميز ستور. وكمان بتعمل مواقع وتطبيقات موبايل وهوية بصرية وإنتاج فيديو.",
+      a: "تميز شركة برمجيات مصرية بدأت في 2023، بتقدّم 7 أنظمة إدارة وكاشير جاهزة للبيزنس: تميز كافيه، تميز ريستورانت، تميز باربر، تميز كلينك، تميز دنتال، تميز بار (بار الجيم)، وتميز ستور. وكمان بتعمل مواقع وتطبيقات موبايل وهوية بصرية وإنتاج فيديو.",
     },
     {
       id: "which-systems",
       q: "إيه الأنظمة اللي تميز بتقدمها؟",
-      a: "8 أنظمة: سيستم كاشير وإدارة كافيهات، سيستم إدارة مطاعم (صالة ومطبخ ودليفري ومنيو QR)، سيستم إدارة صالون حلاقة وباربر شوب بالحجوزات وحساب الحلاقين، برنامج إدارة عيادات ومراكز طبية، برنامج إدارة عيادات أسنان بخطط العلاج والتقسيط، برنامج إدارة صيدليات بالمخزون وتواريخ الصلاحية، سيستم كاشير بار الجيم، وسيستم كاشير محل مع متجر أونلاين على نفس المخزون. كل سيستم ليه صفحة وديمو على tamyaz.online/ar/systems.",
+      a: "7 أنظمة: سيستم كاشير وإدارة كافيهات، سيستم إدارة مطاعم (صالة ومطبخ ودليفري ومنيو QR)، سيستم إدارة صالون حلاقة وباربر شوب بالحجوزات وحساب الحلاقين، برنامج إدارة عيادات ومراكز طبية، برنامج إدارة عيادات أسنان بخطط العلاج والتقسيط، سيستم كاشير بار الجيم، وسيستم كاشير محل مع متجر أونلاين على نفس المخزون. كل سيستم ليه صفحة وديمو على tamyaz.online/ar/systems.",
     },
     {
       id: "demo",
       q: "أقدر أجرّب السيستم قبل ما أشترك؟",
-      a: "أيوه. كل سيستم من الـ8 ليه ديمو متاح دلوقتي من غير تسجيل، وفيه داتا حقيقية بتتجدد كل يوم. الروابط في صفحة كل سيستم.",
+      a: "أيوه. كل سيستم من الـ7 ليه ديمو متاح دلوقتي من غير تسجيل، وفيه داتا حقيقية بتتجدد كل يوم. الروابط في صفحة كل سيستم.",
     },
     {
       id: "arabic",
@@ -32,12 +32,12 @@ const faqs = {
     {
       id: "branches",
       q: "هل الأنظمة بتدعم أكتر من فرع؟",
-      a: "أيوه. أنظمة الباربر والصيدليات والمطاعم وبار الجيم والمتجر فيها إدارة فروع. الفروع الشغالة على أنظمة تميز حاليًا: كافيه +12، مطاعم +4، باربر +8، كلينك +16، أسنان +9، فارما +6، بار الجيم +11، متجر +5 — أكتر من 70 فرع إجمالًا. كلمنا عن عدد فروعك ونظبط السيستم عليه.",
+      a: "أيوه. أنظمة الباربر والمطاعم وبار الجيم والمتجر فيها إدارة فروع. الفروع الشغالة على أنظمة تميز حاليًا: كافيه +12، مطاعم +4، باربر +8، كلينك +16، أسنان +9، بار الجيم +11، متجر +5 — أكتر من 65 فرع إجمالًا. كلمنا عن عدد فروعك ونظبط السيستم عليه.",
     },
     {
       id: "customization",
       q: "ينفع تعدّلوا السيستم على مقاس شغلي؟",
-      a: "أيوه. بنعدّل أي سيستم من الـ8 على مقاس شغلك، ولو محتاج سيستم مختلف خالص بنعملهولك كاستم من الفكرة لحد التشغيل.",
+      a: "أيوه. بنعدّل أي سيستم من الـ7 على مقاس شغلك، ولو محتاج سيستم مختلف خالص بنعملهولك كاستم من الفكرة لحد التشغيل.",
     },
     {
       id: "pricing",
@@ -69,17 +69,17 @@ const faqs = {
     {
       id: "what-is-tamyaz",
       q: "What is Tamyaz (تميز)?",
-      a: "Tamyaz is an Egyptian software company, started in 2023, that offers 8 ready-made management and POS systems for businesses: Tamyaz Cafe, Tamyaz Resto, Tamyaz Barber, Tamyaz Clinic, Tamyaz Dental, Tamyaz Pharma, Tamyaz Bar (gym bar) and Tamyaz Store. It also builds websites, mobile apps, brand identity and video content.",
+      a: "Tamyaz is an Egyptian software company, started in 2023, that offers 7 ready-made management and POS systems for businesses: Tamyaz Cafe, Tamyaz Resto, Tamyaz Barber, Tamyaz Clinic, Tamyaz Dental, Tamyaz Bar (gym bar) and Tamyaz Store. It also builds websites, mobile apps, brand identity and video content.",
     },
     {
       id: "which-systems",
       q: "Which systems does Tamyaz offer?",
-      a: "Eight: a café POS and management system, a restaurant management system (dining room, kitchen, delivery and QR menu), a barbershop and men's salon management system with bookings and barber pay, clinic management software, dental clinic software with treatment plans and installments, a pharmacy management system with stock and expiry dates, a gym-bar POS, and a retail POS with an online store on the same inventory. Each system has its own page and demo at tamyaz.online/en/systems.",
+      a: "Seven: a café POS and management system, a restaurant management system (dining room, kitchen, delivery and QR menu), a barbershop and men's salon management system with bookings and barber pay, clinic management software, dental clinic software with treatment plans and installments, a gym-bar POS, and a retail POS with an online store on the same inventory. Each system has its own page and demo at tamyaz.online/en/systems.",
     },
     {
       id: "demo",
       q: "Can I try a system before subscribing?",
-      a: "Yes. Each of the 8 systems has a live demo open right now with no sign-up, running on real data that refreshes every day. The links are on each system's page.",
+      a: "Yes. Each of the 7 systems has a live demo open right now with no sign-up, running on real data that refreshes every day. The links are on each system's page.",
     },
     { id: "arabic", q: "Are the systems in Arabic?", a: "Yes. All the systems are in Arabic and built for business owners in Egypt." },
     {
@@ -90,12 +90,12 @@ const faqs = {
     {
       id: "branches",
       q: "Do the systems support multiple branches?",
-      a: "Yes. The barber, pharmacy, restaurant, gym-bar and store systems include branch management. Branches running on Tamyaz systems today: Cafe 12+, Resto 4+, Barber 8+, Clinic 16+, Dental 9+, Pharma 6+, Gym Bar 11+, Store 5+ (70+ in total). Tell us how many branches you have and we will set it up accordingly.",
+      a: "Yes. The barber, restaurant, gym-bar and store systems include branch management. Branches running on Tamyaz systems today: Cafe 12+, Resto 4+, Barber 8+, Clinic 16+, Dental 9+, Gym Bar 11+, Store 5+ (65+ in total). Tell us how many branches you have and we will set it up accordingly.",
     },
     {
       id: "customization",
       q: "Can you customize a system for my business?",
-      a: "Yes. We tailor any of the 8 systems to how you work, and if you need something completely different we build it custom, from idea to launch.",
+      a: "Yes. We tailor any of the 7 systems to how you work, and if you need something completely different we build it custom, from idea to launch.",
     },
     {
       id: "pricing",

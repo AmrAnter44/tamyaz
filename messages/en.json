@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "Tamyaz | 8 Management & POS Systems for Cafés, Restaurants, Clinics and Pharmacies in Egypt",
-    "description": "Tamyaz is an Egyptian software company: café POS, restaurant system, barbershop booking, clinic and dental clinic software, pharmacy system, gym-bar POS, and retail POS with an online store — in Arabic, with free demos."
+    "title": "Tamyaz | 7 Management & POS Systems for Cafés, Restaurants and Clinics in Egypt",
+    "description": "Tamyaz is an Egyptian software company: café POS, restaurant system, barbershop booking, clinic and dental clinic software, gym-bar POS, and retail POS with an online store — in Arabic, with free demos."
   },
   "navbar": {
     "cta": "Start Now",
@@ -22,7 +22,7 @@
     "titleEnd": "You're Looking For?",
     "description": "Whether you need to create a brand identity, website, mobile app, marketing campaign, or even accounting and inventory systems - the key to making your project a success starts with having a well-thought-out creative brief.",
     "cta": "Contact Us!",
-    "eyebrow": "8 business management systems",
+    "eyebrow": "7 business management systems",
     "whatsapp": "Chat on WhatsApp",
     "card": {
       "title": "Dashboard",
@@ -34,7 +34,7 @@
   },
   "orbit": {
     "eyebrow": "The Tamyaz ecosystem",
-    "title": "8 systems around your business",
+    "title": "7 systems around your business",
     "subtitle": "Every type of business gets a system built for it — in Arabic, on mobile and desktop.",
     "items": {
       "cafe": {
@@ -52,10 +52,6 @@
       "dental": {
         "name": "Tamyaz Dental",
         "hint": "Dentists"
-      },
-      "pharmacy": {
-        "name": "Tamyaz Pharmacy",
-        "hint": "Pharmacies"
       },
       "gym": {
         "name": "Tamyaz Bar",
@@ -140,19 +136,6 @@
         ],
         "url": "https://demo.dental.tamyaz.online/login",
         "branches": 9
-      },
-      "pharma": {
-        "name": "Tamyaz Pharma",
-        "desc": "For pharmacies: sales, stock and expiry dates under control.",
-        "points": [
-          "Pharmacy point of sale",
-          "Stock and expiry dates",
-          "Purchases and suppliers",
-          "Shifts and cash-drawer differences",
-          "Receivables and payables"
-        ],
-        "url": "https://demo.pharma.tamyaz.online/login",
-        "branches": 6
       },
       "bar": {
         "name": "Tamyaz Bar",

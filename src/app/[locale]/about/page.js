@@ -12,16 +12,16 @@ import { SITE_URL, siteConfig } from "@/lib/site";
 
 const COPY = {
   ar: {
-    title: "عن تميز — شركة برمجيات مصرية بـ8 أنظمة إدارة للبيزنس",
+    title: "عن تميز — شركة برمجيات مصرية بـ7 أنظمة إدارة للبيزنس",
     h1: "عن تميز",
     home: "الرئيسية",
     whatTitle: "إحنا مين؟",
     what: [
       "تميز (Tamyaz) شركة برمجيات مصرية بدأت في 2023. بنبني أنظمة إدارة وكاشير جاهزة لأنواع البيزنس اللي بتقابلها كل يوم في مصر، وبنعدّلها على مقاس شغل كل عميل.",
-      "كل سيستم بالعربي، بيفتح على الموبايل والكمبيوتر، وبيتنزل كتطبيق، وليه ديمو مفتوح من غير تسجيل فيه داتا حقيقية بتتجدد كل يوم. الفروع الشغالة على أنظمة تميز حاليًا: كافيه +12، مطاعم +4، باربر +8، كلينك +16، أسنان +9، فارما +6، بار الجيم +11، متجر +5 — أكتر من 70 فرع إجمالًا.",
+      "كل سيستم بالعربي، بيفتح على الموبايل والكمبيوتر، وبيتنزل كتطبيق، وليه ديمو مفتوح من غير تسجيل فيه داتا حقيقية بتتجدد كل يوم. الفروع الشغالة على أنظمة تميز حاليًا: كافيه +12، مطاعم +4، باربر +8، كلينك +16، أسنان +9، بار الجيم +11، متجر +5 — أكتر من 65 فرع إجمالًا.",
       "وجنب الأنظمة بنعمل مواقع إلكترونية وتطبيقات موبايل وهوية بصرية وتصميمات سوشيال ميديا وإنتاج فيديو.",
     ],
-    systemsTitle: "أنظمتنا الـ8",
+    systemsTitle: "أنظمتنا الـ7",
     workTitle: "من أعمالنا",
     work: [
       ["Memo Group", "منظومة رقمية كاملة لمجموعة عناية رجالي: أنظمة لمحلات الحلاقة والأكاديمية ومحل الكوزمتكس، وتطبيقات للعملاء والطلبة، ومواقع.", "/portfolio/category/memo-group"],
@@ -34,16 +34,16 @@ const COPY = {
     ctaText: "كلمنا على واتساب أو سجّل طلبك، ونرشحلك السيستم المناسب لشغلك.",
   },
   en: {
-    title: "About Tamyaz — Egyptian Software Company with 8 Business Systems",
+    title: "About Tamyaz — Egyptian Software Company with 7 Business Systems",
     h1: "About Tamyaz",
     home: "Home",
     whatTitle: "Who we are",
     what: [
       "Tamyaz (تميز) is an Egyptian software company that started in 2023. We build ready-made management and POS systems for the kinds of businesses you meet every day in Egypt, and we tailor them to how each client works.",
-      "Every system is in Arabic, opens on mobile and desktop, installs as an app, and has an open demo with no sign-up running on real data that refreshes daily. Branches running on Tamyaz systems today: Cafe 12+, Resto 4+, Barber 8+, Clinic 16+, Dental 9+, Pharma 6+, Gym Bar 11+, Store 5+ (70+ in total).",
+      "Every system is in Arabic, opens on mobile and desktop, installs as an app, and has an open demo with no sign-up running on real data that refreshes daily. Branches running on Tamyaz systems today: Cafe 12+, Resto 4+, Barber 8+, Clinic 16+, Dental 9+, Gym Bar 11+, Store 5+ (65+ in total).",
       "Alongside the systems, we build websites, mobile apps, brand identity, social media designs and video content.",
     ],
-    systemsTitle: "Our 8 systems",
+    systemsTitle: "Our 7 systems",
     workTitle: "From our work",
     work: [
       ["Memo Group", "A full digital ecosystem for a men's grooming group: systems for the barbershops, the academy and the cosmetics shop, apps for customers and students, and websites.", "/portfolio/category/memo-group"],

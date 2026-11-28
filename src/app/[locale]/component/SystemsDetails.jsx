@@ -6,7 +6,6 @@ import {
   Scissors,
   Stethoscope,
   Smile,
-  Pill,
   Dumbbell,
   ShoppingBag,
   Check,
@@ -28,12 +27,11 @@ const ICONS = {
   barber: Scissors,
   clinic: Stethoscope,
   dental: Smile,
-  pharma: Pill,
   bar: Dumbbell,
   shop: ShoppingBag,
 };
 
-const ORDER = ["cafe", "resto", "barber", "clinic", "dental", "pharma", "bar", "shop"];
+const ORDER = ["cafe", "resto", "barber", "clinic", "dental", "bar", "shop"];
 
 // نفس رقم الواتساب المستخدم في باقي الموقع (Nav / Footer / Cta)
 const WHATSAPP_URL = "https://wa.me/201028518754";
